@@ -1,0 +1,73 @@
+{
+  "name": "chalk-fast",
+  "version": "1.0.0",
+  "description": "The fastest and tiniest terminal color library. <3KB, 2x faster than picocolors, supports 256/Truecolor, works everywhere.",
+  "main": "./dist/index.js",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "build": "tsup src/index.ts --format cjs,esm --dts --clean --minify",
+    "dev": "tsup src/index.ts --format cjs,esm --dts --watch",
+    "test": "node --test test/*.test.js",
+    "bench": "node bench/benchmark.js",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "chalk",
+    "color",
+    "colors",
+    "terminal",
+    "console",
+    "cli",
+    "ansi",
+    "style",
+    "styles",
+    "rgb",
+    "256",
+    "truecolor",
+    "fast",
+    "tiny",
+    "lightweight",
+    "picocolors",
+    "kleur",
+    "colorette",
+    "typescript",
+    "zero-dependency"
+  ],
+  "author": "Will Zhang",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/willzhangfly/chalk-fast"
+  },
+  "homepage": "https://github.com/willzhangfly/chalk-fast#readme",
+  "bugs": {
+    "url": "https://github.com/willzhangfly/chalk-fast/issues"
+  },
+  "funding": {
+    "type": "buymeacoffee",
+    "url": "https://buymeacoffee.com/willzhangfly"
+  },
+  "devDependencies": {
+    "@types/node": "^25.2.3",
+    "chalk": "^5.6.2",
+    "picocolors": "^1.1.1",
+    "tsup": "^8.0.1",
+    "typescript": "^5.3.3"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
